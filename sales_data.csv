@@ -1,0 +1,52 @@
+
+order_id,product,category,quantity,price,order_date
+ORD001,Rice,Grains,2,60,2025-01-05
+ORD002,Milk,Dairy,3,30,2025-01-08
+ORD003,Bread,Bakery,2,40,2025-01-12
+ORD004,Apples,Fruits,4,120,2025-01-15
+ORD005,Potatoes,Vegetables,5,30,2025-01-19
+ORD006,Cooking Oil,Oil,2,150,2025-02-03
+ORD007,Eggs,Dairy,2,70,2025-02-07
+ORD008,Bananas,Fruits,6,50,2025-02-11
+ORD009,Wheat Flour,Grains,3,45,2025-02-18
+ORD010,Tomatoes,Vegetables,4,40,2025-02-22
+ORD011,Cheese,Dairy,2,100,2025-03-04
+ORD012,Biscuits,Snacks,5,20,2025-03-09
+ORD013,Onions,Vegetables,4,35,2025-03-14
+ORD014,Oranges,Fruits,3,80,2025-03-20
+ORD015,Sugar,Grains,2,45,2025-03-25
+ORD016,Milk,Dairy,4,30,2025-04-02
+ORD017,Rice,Grains,3,60,2025-04-06
+ORD018,Bread,Bakery,5,40,2025-04-12
+ORD019,Potatoes,Vegetables,6,30,2025-04-17
+ORD020,Apples,Fruits,2,120,2025-04-23
+ORD021,Cooking Oil,Oil,3,150,2025-05-03
+ORD022,Bananas,Fruits,5,50,2025-05-08
+ORD023,Eggs,Dairy,3,70,2025-05-13
+ORD024,Tomatoes,Vegetables,6,40,2025-05-19
+ORD025,Wheat Flour,Grains,4,45,2025-05-26
+ORD026,Cheese,Dairy,3,100,2025-06-02
+ORD027,Onions,Vegetables,5,35,2025-06-09
+ORD028,Biscuits,Snacks,4,20,2025-06-15
+ORD029,Oranges,Fruits,5,80,2025-06-21
+ORD030,Sugar,Grains,3,45,2025-06-28
+ORD031,Yogurt,Dairy,4,35,2025-01-22
+ORD032,Spinach,Vegetables,3,25,2025-01-25
+ORD033,Pasta,Grains,2,55,2025-02-12
+ORD034,Grapes,Fruits,3,90,2025-02-15
+ORD035,Butter,Dairy,2,55,2025-02-25
+ORD036,Tea,Beverages,1,180,2025-03-02
+ORD037,Coffee,Beverages,2,220,2025-03-12
+ORD038,Cucumber,Vegetables,5,25,2025-03-18
+ORD039,Mangoes,Fruits,4,100,2025-04-08
+ORD040,Paneer,Dairy,2,90,2025-04-15
+ORD041,Chickpeas,Grains,3,80,2025-04-27
+ORD042,Green Peas,Vegetables,4,60,2025-05-06
+ORD043,Strawberries,Fruits,2,140,2025-05-16
+ORD044,Juice,Beverages,3,75,2025-05-23
+ORD045,Cornflakes,Breakfast,2,130,2025-06-05
+ORD046,Chocolate,Snacks,4,50,2025-06-12
+ORD047,Garlic,Vegetables,3,45,2025-06-18
+ORD048,Water Bottles,Beverages,6,20,2025-06-23
+ORD049,Peanut Butter,Spreads,2,160,2025-06-25
+ORD050,Jam,Spreads,3,85,2025-06-30
